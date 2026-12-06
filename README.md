@@ -8,6 +8,12 @@
 
 Welcome to my portfolio repository. I work on practical projects across **business analytics, data visualization, data mining, and web-based tools**.
 
+<p>
+  <a href="https://muhammad-bin-asim-portfolio.muhammadbinasim33.workers.dev">
+    <img src="https://img.shields.io/badge/Visit%20My%20Live%20Portfolio-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my live portfolio">
+  </a>
+</p>
+
 ## Featured work
 - [Horizon Bid Room](https://muhammadbinasim33-ui.github.io/Horizon-bid-room-web-/) — Web dashboard for project bidding and opportunity review.
 - [Horizon Strategy](https://muhammadbinasim33-ui.github.io/Horizon-strategy-web-/) — Interactive strategic planning and progress-tracking dashboard.
@@ -18,6 +24,7 @@ Welcome to my portfolio repository. I work on practical projects across **busine
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/muhammad-bin-asim-464485297)
 - [GitHub](https://github.com/muhammadbinasim33-ui)
+- [Live Professional Portfolio](https://muhammad-bin-asim-portfolio.muhammadbinasim33.workers.dev)
 
 ---
 <p align="center"><strong>Turning Data into Decisions.</strong></p>
